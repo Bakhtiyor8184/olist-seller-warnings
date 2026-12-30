@@ -3,6 +3,11 @@
 ## Research goal
 Find which sellers the Olist marketplace (Brazil) should warn, based on late deliveries they contributed to and bad reviews, and use sales value to decide whom to contact first.
 
+## Live app
+https://olist-seller-warnings-nh4pirhoa6y7appfugog3xe.streamlit.app/
+
+The first time, open the Sign up tab. Accounts on the online app may be erased when it restarts, so sign up again if login fails.
+
 ## Dataset
 Link: https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce
 

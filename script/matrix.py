@@ -4,7 +4,7 @@ import numpy as np
 from cleaning import big_sellers
 
 # 1. Turn the table into a matrix: 210 sellers x 3 columns
-data = big_sellers[["late_rate", "avg_scores", "sales"]]
+data = big_sellers[["late_rate", "avg_score", "sales"]]
 X = data.to_numpy()
 
 # 2. Put all columns on the same scale

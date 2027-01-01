@@ -1,3 +1,4 @@
+"""Load the data into SQLite and run SQL queries with JOINs and aggregations."""
 import sqlite3
 import pandas as pd
 from cleaning import clean, items, reviews   

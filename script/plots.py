@@ -78,7 +78,7 @@ def plot_score_box(data):
 
 def plot_correlation(data):
     """Heatmap: how the seller measures move together."""
-    matrix = data[["orders", "late_rate", "avg_scores", "sales"]].corr()
+    matrix = data[["orders", "late_rate", "avg_score", "sales"]].corr()
     fig, ax = plt.subplots()
     sns.heatmap(matrix, annot=True, cmap="coolwarm", vmin=-1, vmax=1, ax=ax)
     ax.set_title("Correlation between seller measures")

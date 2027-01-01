@@ -52,6 +52,7 @@ On first use, open the Sign up tab (name, surname, date of birth, email, passwor
 
 ## Which ranking to use
 The warning rules decide who is warned. Inside each level, sellers with higher sales are contacted first. The NumPy risk score is only a second check.
+The risk score weights are my own choice: late rate 0.5, review score -0.3 (a higher score means less risk) and sales 0.2.
 
 ## Main findings
 - 6,534 orders (6.77%) were late.
@@ -64,3 +65,5 @@ The warning rules decide who is warned. Inside each level, sellers with higher s
 
 ## Limitation
 A missed shipping deadline does not prove that the seller caused the whole delay. Many late orders were handed over on time.
+
+1,275 orders have more than one seller. The data does not show which seller caused a delay, so every seller in a late order gets the late delivery and the review score. This can be unfair to sellers who did nothing wrong.

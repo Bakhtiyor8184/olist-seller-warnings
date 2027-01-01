@@ -120,7 +120,7 @@ with tab3:
     st.download_button("Download this list (CSV)", table.to_csv(), "seller_warnings.csv")
 
     # Two extra charts that always use all the data
-    st.subheader("Late rate by state and seller correlations (all dates)")
+    st.subheader("Late rate by state and seller correlations (all dates, all states)")
     left, right = st.columns(2)
     with left:
         show(plot_state_late_rate(seller_orders))
